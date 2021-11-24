@@ -1,0 +1,2 @@
+* use mui inital style to set padding, margin etc to 0
+* each field uses a function that updates that state, by index, then in context, useEffect listener on fields' state. Triggers global update w. calculations etc
