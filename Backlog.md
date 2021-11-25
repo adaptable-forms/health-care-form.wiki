@@ -1,1 +1,2 @@
 * each field uses a function that updates that state, by index, then in context, useEffect listener on fields' state. Triggers global update w. calculations etc
+* language prop, default English, SE option also. 
